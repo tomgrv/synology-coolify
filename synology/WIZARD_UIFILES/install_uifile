@@ -4,55 +4,84 @@
         "items": [
             {
                 "type": "textfield",
-                "desc": "Coolify Configuration",
+                "desc": "Values from https://cdn.coollabs.io/coolify/.env.production",
                 "subitems": [
                     {
                         "key": "app_id",
-                        "desc": "Application ID (random hex string)",
+                        "desc": "APP_ID (random string)",
                         "validator": {
                             "allowBlank": false
                         }
                     },
                     {
                         "key": "app_key",
-                        "desc": "Application Key (base64:... from `openssl rand -base64 32`)",
+                        "desc": "APP_KEY (base64:... e.g. openssl rand -base64 32)",
                         "validator": {
                             "allowBlank": false
                         }
                     },
                     {
+                        "key": "db_username",
+                        "desc": "DB_USERNAME",
+                        "validator": {
+                            "allowBlank": false
+                        },
+                        "defaultValue": "coolify"
+                    },
+                    {
                         "key": "db_password",
-                        "desc": "Database Password",
+                        "desc": "DB_PASSWORD",
                         "validator": {
                             "allowBlank": false
                         }
                     },
                     {
                         "key": "redis_password",
-                        "desc": "Redis Password",
+                        "desc": "REDIS_PASSWORD",
                         "validator": {
                             "allowBlank": false
                         }
                     },
                     {
                         "key": "pusher_app_id",
-                        "desc": "Pusher App ID",
+                        "desc": "PUSHER_APP_ID",
                         "validator": {
                             "allowBlank": false
                         }
                     },
                     {
                         "key": "pusher_app_key",
-                        "desc": "Pusher App Key",
+                        "desc": "PUSHER_APP_KEY",
                         "validator": {
                             "allowBlank": false
                         }
                     },
                     {
                         "key": "pusher_app_secret",
-                        "desc": "Pusher App Secret",
+                        "desc": "PUSHER_APP_SECRET",
                         "validator": {
                             "allowBlank": false
+                        }
+                    },
+                    {
+                        "key": "root_username",
+                        "desc": "ROOT_USERNAME (optional)",
+                        "validator": {
+                            "allowBlank": true
+                        }
+                    },
+                    {
+                        "key": "root_user_email",
+                        "desc": "ROOT_USER_EMAIL (optional)",
+                        "validator": {
+                            "allowBlank": true
+                        }
+                    },
+                    {
+                        "key": "root_user_password",
+                        "desc": "ROOT_USER_PASSWORD (optional)",
+                        "validator": {
+                            "allowBlank": true
                         }
                     }
                 ]

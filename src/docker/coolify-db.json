@@ -1,0 +1,42 @@
+{
+    "cmd": "",
+    "cpu_priority": "90",
+    "enable_publish_all_ports": false,
+    "enable_restart_policy": true,
+    "is_package": true,
+    "memory_limit": 0,
+    "shortcut": {
+        "enable_shortcut": false
+    },
+    "network": [
+        {
+            "driver": "bridge",
+            "name": "coolify"
+        }
+    ],
+    "name": "coolify-db",
+    "image": "postgres:15-alpine",
+    "privileged": false,
+    "port_bindings": [],
+    "env_variables": [
+        {
+            "key": "POSTGRES_USER",
+            "value": "{{wizard.db_username}}"
+        },
+        {
+            "key": "POSTGRES_PASSWORD",
+            "value": "{{wizard.db_password}}"
+        },
+        {
+            "key": "POSTGRES_DB",
+            "value": "coolify"
+        }
+    ],
+    "volume_bindings": [
+        {
+            "host_absolute_path": "/volume1/docker/coolify/db",
+            "mount_point": "/var/lib/postgresql/data",
+            "type": "rw"
+        }
+    ]
+}

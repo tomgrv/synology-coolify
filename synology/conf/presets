@@ -1,6 +1,14 @@
 {
     "docker": [
         {
+            "profile": "./docker/coolify-db.json",
+            "preload": false
+        },
+        {
+            "profile": "./docker/coolify-redis.json",
+            "preload": false
+        },
+        {
             "profile": "./docker/coolify.json",
             "preload": false
         }
