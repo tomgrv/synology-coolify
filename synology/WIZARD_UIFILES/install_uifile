@@ -1,0 +1,62 @@
+[
+    {
+        "step_title": "Coolify Configuration",
+        "items": [
+            {
+                "type": "textfield",
+                "desc": "Coolify Configuration",
+                "subitems": [
+                    {
+                        "key": "app_id",
+                        "desc": "Application ID (random hex string)",
+                        "validator": {
+                            "allowBlank": false
+                        }
+                    },
+                    {
+                        "key": "app_key",
+                        "desc": "Application Key (base64:... from `openssl rand -base64 32`)",
+                        "validator": {
+                            "allowBlank": false
+                        }
+                    },
+                    {
+                        "key": "db_password",
+                        "desc": "Database Password",
+                        "validator": {
+                            "allowBlank": false
+                        }
+                    },
+                    {
+                        "key": "redis_password",
+                        "desc": "Redis Password",
+                        "validator": {
+                            "allowBlank": false
+                        }
+                    },
+                    {
+                        "key": "pusher_app_id",
+                        "desc": "Pusher App ID",
+                        "validator": {
+                            "allowBlank": false
+                        }
+                    },
+                    {
+                        "key": "pusher_app_key",
+                        "desc": "Pusher App Key",
+                        "validator": {
+                            "allowBlank": false
+                        }
+                    },
+                    {
+                        "key": "pusher_app_secret",
+                        "desc": "Pusher App Secret",
+                        "validator": {
+                            "allowBlank": false
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+]

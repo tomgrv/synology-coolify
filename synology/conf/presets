@@ -1,0 +1,8 @@
+{
+    "docker": [
+        {
+            "profile": "./docker/coolify.json",
+            "preload": false
+        }
+    ]
+}
