@@ -6,6 +6,7 @@
 .env*
 !.env.project
 !.env.vault
+!src/coolify/.env
 
 ## Logs
 *.log

@@ -1,1 +1,10 @@
-{}
+{
+    "docker-project": {
+        "projects": [
+            {
+                "name": "coolify",
+                "path": "coolify"
+            }
+        ]
+    }
+}
