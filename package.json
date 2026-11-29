@@ -1,0 +1,34 @@
+{
+    "name": "coolify",
+    "version": "0.0.1+latest",
+    "description": "Run Coolify on your Synology NAS using the coollabsio/coolify docker image.",
+    "license": "MIT",
+    "scripts": {
+        "release": "npx --yes commit-and-tag-version --no-verify --"
+    },
+    "devDependencies": {
+        "commit-and-tag-version": "^12.5.1"
+    },
+    "commit-and-tag-version": {
+        "bumpFiles": [
+            {
+                "filename": "package.json",
+                "updater": "json-withmetadata"
+            },
+            {
+                "filename": "VERSION",
+                "type": "plain-text"
+            }
+        ]
+    },
+    "synology": {
+        "displayname": "Coolify",
+        "distributor": "github.com/tomgrv",
+        "distributor_url": "https://github.com/tomgrv/synology-coolify",
+        "maintainer": "github.com/coollabsio",
+        "maintainer_url": "https://github.com/coollabsio/coolify",
+        "os_min_ver": "7.0-40337",
+        "support_url": "https://github.com/tomgrv/synology-coolify/issues"
+    },
+    "target": "./src"
+}

@@ -1,0 +1,23 @@
+## Modules
+/node_modules
+**/node_modules
+
+## DotEnv
+.env*
+!.env.project
+!.env.vault
+!src/coolify/.env
+
+## Logs
+*.log
+*.cache
+
+## Misc
+.history
+.version.json
+.mono
+.toolkit
+bin
+obj
+./.gitattributes
+.github/workflows/.secrets
